@@ -1,0 +1,37 @@
+# ERA5 data — download separately via CDS
+*.nc
+*.nc4
+data/
+
+# Generated figures
+figures/
+
+# Jupyter
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+dist/
+build/
+
+# Virtual environments
+.venv/
+venv/
+env/
+.conda/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# CDS API credentials (never commit)
+.cdsapirc
